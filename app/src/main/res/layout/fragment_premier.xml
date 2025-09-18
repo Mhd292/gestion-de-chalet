@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PremierFragment">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@color/bleu">
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="220dp"
+            android:hint="Votre nom ici"
+            android:id="@+id/nom"
+            android:gravity="center"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text" />
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Votre prénom ici"
+            android:id="@+id/prenom"
+            android:gravity="center"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Nombre de personne"
+                android:gravity="center"
+                android:id="@+id/nbrper"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                android:background="@android:drawable/edit_text" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="+"
+                    android:id="@+id/plus"
+                    android:background="@android:color/holo_purple"
+                    android:textColor="@android:color/white"/>
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="-"
+                    android:id="@+id/moins"
+                    android:layout_marginTop="8dp"
+                    android:background="@android:color/holo_purple"
+                    android:textColor="@android:color/white"/>
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Date de début"
+                android:gravity="center"
+                android:id="@+id/date_debut"
+                android:padding="10dp"
+                android:background="@android:drawable/edit_text" />
+
+            <Button
+                android:id="@+id/datedebut"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:background="@android:color/holo_purple"
+                android:text="..."
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Date de fin"
+                android:id="@+id/date_fin"
+                android:gravity="center"
+                android:padding="10dp"
+                android:background="@android:drawable/edit_text" />
+
+            <Button
+                android:id="@+id/datedefin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/holo_purple"
+                android:text="..."
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DÉMARRER LA RÉSERVATION"
+            android:id="@+id/demarrer_reservation"
+            android:layout_marginTop="70dp"
+            android:background="@android:color/holo_purple"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+
+</FrameLayout>
